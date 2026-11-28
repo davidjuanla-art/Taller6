@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Fronted/Fronted.csproj" />
+  <Project Path="StreetGraphFile.backend/StreetGraphFile.backend.csproj" />
+</Solution>

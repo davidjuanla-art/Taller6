@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Fronted/1.0.0": {
+        "dependencies": {
+          "StreetGraphFile.backend": "1.0.0"
+        },
+        "runtime": {
+          "Fronted.dll": {}
+        }
+      },
+      "StreetGraphFile.backend/1.0.0": {
+        "runtime": {
+          "StreetGraphFile.backend.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Fronted/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "StreetGraphFile.backend/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
