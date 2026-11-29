@@ -1,10 +1,12 @@
-﻿namespace StreetGraphFile.backend;
+﻿// C:\Users\Acer 23\OneDrive\Desktop\city_mini.txt
+//C:\Users\Acer 23\OneDrive\Desktop\packages_mini.txt
+
+namespace StreetGraphFile.backend;
 
 public static class RoutePlanner
 {
     private const int DefaultSeed = 20261129;
     private const int MultiStartTrials = 10;
-
 
     public static void ValidateReachability(
         Graph<string> graph,
@@ -112,8 +114,6 @@ public static class RoutePlanner
             deliveryLocIdx[p] = locToIndex[packages[p].Delivery];
         }
 
-        // 0 .. nPkgs - 1       => Pickup del paquete p
-        // nPkgs .. 2*nPkgs - 1 => Delivery del paquete (act - nPkgs)
         int ActionLoc(int act) => act < nPkgs ? pickupLocIdx[act] : deliveryLocIdx[act - nPkgs];
 
         double EvalSeq(int[] seq)
@@ -296,7 +296,6 @@ public static class RoutePlanner
         {
             improved = false;
 
-            // 1. Reubicar un paquete completo (Pickup + Delivery)
             for (int p = 0; p < nPkgs; p++)
             {
                 int pickAct = p;
@@ -322,6 +321,9 @@ public static class RoutePlanner
                             else cand[k] = reduced[src++];
                         }
 
+                        if (!HasValidPrecedence(cand, nPkgs))
+                            continue;
+
                         double cost = evalSeq(cand);
                         if (cost + 1e-6 < bestCost)
                         {
@@ -333,7 +335,6 @@ public static class RoutePlanner
                 }
             }
 
-            // 2. Mover una sola acción respetando precedencia
             for (int from = 0; from < best.Length; from++)
             {
                 int moving = best[from];
@@ -352,7 +353,9 @@ public static class RoutePlanner
                 }
 
                 int minTo = isPickup ? 0 : partnerPos + 1;
-                int maxTo = isPickup ? partnerPos : best.Length - 1;
+                int maxTo = isPickup
+                    ? (from < partnerPos ? partnerPos - 1 : partnerPos)
+                    : best.Length - 1;
 
                 for (int to = minTo; to <= maxTo; to++)
                 {
@@ -370,6 +373,9 @@ public static class RoutePlanner
                         cand[to] = moving;
                     }
 
+                    if (!HasValidPrecedence(cand, nPkgs))
+                        continue;
+
                     double cost = evalSeq(cand);
                     if (cost + 1e-6 < bestCost)
                     {
@@ -382,6 +388,26 @@ public static class RoutePlanner
         }
 
         return best;
+    }
+
+    private static bool HasValidPrecedence(int[] seq, int nPkgs)
+    {
+        bool[] picked = new bool[nPkgs];
+        for (int i = 0; i < seq.Length; i++)
+        {
+            int act = seq[i];
+            if (act < nPkgs)
+            {
+                picked[act] = true;
+            }
+            else
+            {
+                int pkg = act - nPkgs;
+                if (!picked[pkg])
+                    return false;
+            }
+        }
+        return true;
     }
 
     public static bool IsValid(
