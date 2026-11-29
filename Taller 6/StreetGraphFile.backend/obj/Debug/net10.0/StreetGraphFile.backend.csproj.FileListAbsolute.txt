@@ -11,3 +11,16 @@ C:\Projects\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\refint\StreetGrap
 C:\Projects\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGraphFile.backend.pdb
 C:\Projects\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\ref\StreetGraphFile.backend.dll
 C:\Projects\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGr.CECA696C.Up2Date
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGraphFile.backend.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGraphFile.backend.AssemblyInfoInputs.cache
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGraphFile.backend.AssemblyInfo.cs
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGraphFile.backend.csproj.CoreCompileInputs.cache
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGraphFile.backend.sourcelink.json
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGraphFile.backend.dll
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\refint\StreetGraphFile.backend.dll
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGraphFile.backend.pdb
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\bin\Debug\net10.0\StreetGraphFile.backend.deps.json
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\bin\Debug\net10.0\StreetGraphFile.backend.dll
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\bin\Debug\net10.0\StreetGraphFile.backend.pdb
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\ref\StreetGraphFile.backend.dll
+C:\Users\Acer 23\source\repos\Taller6\Taller 6\StreetGraphFile.backend\obj\Debug\net10.0\StreetGr.CECA696C.Up2Date

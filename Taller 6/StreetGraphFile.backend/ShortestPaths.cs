@@ -1,8 +1,5 @@
-﻿using System;
-using System.Collections.Generic;
-using StreetGraphFile.backend;
-
-namespace Backend;
+﻿
+namespace StreetGraphFile.backend;
 
 public sealed class ShortestPathResult<T> where T : notnull
 {
@@ -25,10 +22,7 @@ public sealed class ShortestPathResult<T> where T : notnull
         return Distances.TryGetValue(goal, out double dist) ? dist : null;
     }
 
-    /// <summary>
-    /// Reconstructs the shortest path from Start to goal.
-    /// Returns an empty list if goal is not reachable.
-    /// </summary>
+  
     public List<T> GetPath(T goal)
     {
         List<T> path = new();
@@ -53,16 +47,14 @@ public sealed class ShortestPathResult<T> where T : notnull
 
 public static class ShortestPaths
 {
-    /// <summary>
-    /// Computes shortest paths from start in a non-negative weighted graph using Dijkstra.
-    /// </summary>
+
     public static ShortestPathResult<T> Dijkstra<T>(Graph<T> graph, T start) where T : notnull
     {
         if (graph == null)
             throw new ArgumentNullException(nameof(graph));
 
         if (!graph.ContainsVertex(start))
-            throw new KeyNotFoundException($"Start vertex '{start}' does not exist in the graph.");
+            throw new KeyNotFoundException($"El vértice inicial '{start}' no existe en el grafo.");
 
         Dictionary<T, double> distances = new()
         {
@@ -86,7 +78,7 @@ public static class ShortestPaths
             foreach (Edge<T> edge in graph.EdgesFrom(current))
             {
                 if (edge.Weight < 0 || !double.IsFinite(edge.Weight))
-                    throw new InvalidOperationException($"Dijkstra requires finite non-negative weights, got {edge.Weight} on {edge}.");
+                    throw new InvalidOperationException($"Dijkstra requires finite non-negative weights; received {edge.Weight} on {edge}");
 
                 T next = edge.To;
                 if (visited.Contains(next))
