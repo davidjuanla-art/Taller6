@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Fronted")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+95bf26c8d73b75cf99455f188b761864bc7db515")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+84b5b9b83596327882bad2108ec42249e9e708c5")]
 [assembly: System.Reflection.AssemblyProductAttribute("Fronted")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Fronted")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
